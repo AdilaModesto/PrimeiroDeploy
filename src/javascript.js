@@ -8,7 +8,7 @@ form.addEventListener("submit", function(e) {
     const password = document.getElementById("password").value;
 
     // Simulação de login
-    if (username === "admin" && password === "1234") {
+    if (username === "admin" && password === "12345") {
         message.style.color = "green";
         message.textContent = "Login bem-sucedido!";
     } else {
